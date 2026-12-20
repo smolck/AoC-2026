@@ -29,16 +29,6 @@
 
 ; Part two
 
-(defun str-to-scores (s)
-  (loop for item in (coerce s 'list)
-        for value from 6 downto 1
-        collect (cons item value)))
-
-(defun scores (letter)
-  (case letter
-    (#\r (str-to-scores "roygbv"))
-    (#\o (str-to-scores "oygbvr"))))
-
 (defun score-for (letter)
   (case letter
     (#\r 6)
