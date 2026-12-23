@@ -2,7 +2,7 @@
 
 (defparameter *nums* (make-hash-table))
 
-(with-open-file (stream "day1/input.txt")
+(with-open-file (stream "input1.txt")
   (loop for line = (read-line stream nil)
        while line
        for n = (parse-integer line :junk-allowed t)

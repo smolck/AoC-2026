@@ -23,7 +23,7 @@
 ;; (prog-result "vbgyor") ; => 30
 ;; (prog-result "vvvvvv") ; => 35
 
-(with-open-file (stream "day2/input.txt")
+(with-open-file (stream "input2.txt")
   (let ((p (read-line stream nil)))
     (format t "Result for part 1 is: ~d~%" (prog-result p))))
 
@@ -41,7 +41,7 @@
 (defun rearrange-for-max-distance (p)
   (coerce (sort (coerce p 'list) #'> :key #'score-for) 'string))
 
-(with-open-file (stream "day2/input.txt")
+(with-open-file (stream "input2.txt")
   (let* ((p (read-line stream nil))
          (p2 (rearrange-for-max-distance p)))
     (format t "Result for part 2 is: ~d~%" (prog-result p2))))
